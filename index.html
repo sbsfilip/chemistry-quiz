@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemistry Quiz | By Erdem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- WELCOME SCREEN -->
+        <section id="welcomeScreen">
+            <h1>CHEMISTRY QUIZ</h1>
+            <p>Welcome to the world of chemistry.</p>
+            <button id="startButton">START QUIZ</button>
+        </section>
+
+        <!-- INTRO SCREEN -->
+        <section id="introScreen" class="hidden">
+            <h1>5 QUESTIONS</h1>
+            <p>MINI CHEMISTRY TEST</p>
+            <p>Are you ready?</p>
+        </section>
+
+        <!-- QUIZ SCREEN -->
+        <section id="quizScreen" class="hidden">
+
+            <p id="questionNumber">QUESTION 1 / 5</p>
+
+            <h2 id="questionText"></h2>
+
+            <div id="options"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextButton" class="hidden">
+                NEXT QUESTION
+            </button>
+
+        </section>
+
+        <!-- RESULT SCREEN -->
+        <section id="resultScreen" class="hidden">
+
+            <h1>QUIZ COMPLETED!</h1>
+
+            <p id="scoreText"></p>
+
+            <h2>A MESSAGE TO THE FUTURE</h2>
+
+            <p class="futureMessage">
+                1 January 2027 — To the future:
+
+                Today, we created a chemistry poster.
+                Tomorrow, perhaps a software, a technology
+                or a project that changes the world...
+
+                BY ERDEM
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
